@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "round": 1255,
-  "draw_date": "2026-12-19",
+  "round": 1256,
+  "draw_date": "2026-12-26",
   "numbers": [
-    4,
-    14,
-    16,
+    9,
+    10,
+    15,
+    21,
     23,
-    31,
-    45
+    40
   ],
-  "bonus": 27,
+  "bonus": 28,
   "verified": true,
   "source": "dhlottery",
-  "published_at": "2026-12-19T23:08:44+09:00"
+  "published_at": "2026-12-26T22:25:52+09:00"
 }
